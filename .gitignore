@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build outputs & APKs
+*.apk
+*.aab
+dist/
+web-build/
+.expo/
+
+# Native generated folders
+hungrysaver-mobile-app/android/
+hungrysaver-mobile-app/ios/
+
+# Local env files
+.env
+.env*.local
+
+# Test artifacts & reports
+hungrysaver_test_screenshots/
+reports/
+
+# OS & logs
+.DS_Store
+npm-debug.*
+yarn-debug.*
+yarn-error.*
